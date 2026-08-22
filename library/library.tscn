@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://dkxvilypm2m0m"]
+
+[ext_resource type="PackedScene" uid="uid://ogiy2il0kqa8" path="res://gb_models/library.glb" id="1_7ojmq"]
+
+[node name="library" unique_id=188593146 instance=ExtResource("1_7ojmq")]
