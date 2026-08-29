@@ -1,24 +1,14 @@
 [gd_scene format=3 uid="uid://s1fgcotlb7iv"]
 
-[ext_resource type="Texture2D" uid="uid://dp40nxeix0fy6" path="res://icon.svg" id="1_t2m8p"]
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_lrkm6"]
-size = Vector3(15, 1, 15)
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gvta0"]
-albedo_texture = ExtResource("1_t2m8p")
-uv1_scale = Vector3(3, 2, 1)
-
-[sub_resource type="BoxMesh" id="BoxMesh_dfv1y"]
+[ext_resource type="PackedScene" uid="uid://dkxvilypm2m0m" path="res://library/library.tscn" id="1_t2m8p"]
+[ext_resource type="PackedScene" uid="uid://4x3x1bsl8w6b" path="res://player/player.tscn" id="2_tb57w"]
 
 [node name="Ground" type="Node3D" unique_id=1215589187]
 
-[node name="floor" type="StaticBody3D" parent="." unique_id=505105129]
+[node name="library" parent="." unique_id=188593146 instance=ExtResource("1_t2m8p")]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="floor" unique_id=1485305301]
-shape = SubResource("BoxShape3D_lrkm6")
+[node name="player" parent="." unique_id=825462819 instance=ExtResource("2_tb57w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 57.5627, 19.797268, 172.45226)
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="floor" unique_id=664428174]
-transform = Transform3D(15, 0, 0, 0, 1, 0, 0, 0, 15, 0, 0, 0)
-material_override = SubResource("StandardMaterial3D_gvta0")
-mesh = SubResource("BoxMesh_dfv1y")
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=502552033]
+transform = Transform3D(0.94621646, 0, -0.32353446, 0, 1, 0, 0.32353446, 0, 0.94621646, 20.474533, 46.09552, 118.881485)
