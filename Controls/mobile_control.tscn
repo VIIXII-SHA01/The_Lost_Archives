@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://crk1x28mfvxe2"]
+
+[ext_resource type="Script" uid="uid://chc2ytwcccy8r" path="res://Controls/virtual_joystick.gd" id="1_pf1ws"]
+
+[node name="MobileControls" type="Control" unique_id=1074595821]
+layout_mode = 3
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -53.0
+offset_top = -38.0
+offset_right = -53.0
+offset_bottom = -38.0
+
+[node name="Joystick" type="Control" parent="." unique_id=1869965219]
+anchors_preset = 0
+offset_left = 106.0
+offset_top = 380.0
+offset_right = 326.0
+offset_bottom = 600.0
+script = ExtResource("1_pf1ws")

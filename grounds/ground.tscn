@@ -2,6 +2,8 @@
 
 [ext_resource type="PackedScene" uid="uid://dkxvilypm2m0m" path="res://library/library.tscn" id="1_t2m8p"]
 [ext_resource type="PackedScene" uid="uid://4x3x1bsl8w6b" path="res://player/player.tscn" id="2_tb57w"]
+[ext_resource type="PackedScene" uid="uid://crk1x28mfvxe2" path="res://Controls/mobile_control.tscn" id="3_spvov"]
+[ext_resource type="Script" uid="uid://chc2ytwcccy8r" path="res://Controls/virtual_joystick.gd" id="4_6hcos"]
 
 [node name="Ground" type="Node3D" unique_id=1215589187]
 
@@ -12,3 +14,16 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 57.5627, 19.797268, 172.45226
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=502552033]
 transform = Transform3D(0.94621646, 0, -0.32353446, 0, 1, 0, 0.32353446, 0, 0.94621646, 20.474533, 46.09552, 118.881485)
+
+[node name="MobileControls" parent="." unique_id=1074595821 instance=ExtResource("3_spvov")]
+anchors_preset = 15
+
+[node name="Joystick2" type="Control" parent="MobileControls" unique_id=149264852]
+anchors_preset = 0
+offset_left = 106.0
+offset_top = 380.0
+offset_right = 326.0
+offset_bottom = 600.0
+script = ExtResource("4_6hcos")
+
+[connection signal="joystick_moved" from="MobileControls/Joystick2" to="player" method="_on_joystick_2_joystick_moved"]

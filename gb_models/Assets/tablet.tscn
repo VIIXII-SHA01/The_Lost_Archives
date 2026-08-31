@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://dicwysnht4qvx"]
+
+[ext_resource type="PackedScene" uid="uid://ba31600x8r38x" path="res://gb_models/tablet_cybersec_transparent.glb" id="1_lwj6q"]
+
+[node name="convert" unique_id=665233912 instance=ExtResource("1_lwj6q")]
